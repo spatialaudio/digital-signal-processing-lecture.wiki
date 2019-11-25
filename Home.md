@@ -1,1 +1,3 @@
-Welcome to the digital-signal-processing-lecture wiki!
+# Lecture Notes on Digital Signal Processing
+
+* [Implementation Details](implementation)
