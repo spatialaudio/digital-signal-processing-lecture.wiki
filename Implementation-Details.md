@@ -5,3 +5,9 @@
 * figures are stored in two formats
     1. SVG for online viewing
     2. PDF for export of notebooks
+
+# Continuous Integration
+
+Is realised by building a PDF using `sphinx` with the `nbsphinx` extension
+
+* sphinx configuration: `conf.py`
