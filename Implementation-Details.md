@@ -10,4 +10,8 @@
 
 Is realised by executing all notebooks using [sphinx](http://www.sphinx-doc.org) with the [nbsphinx](https://nbsphinx.readthedocs.io) extension
 
-* sphinx configuration: `./conf.py`
+## Travis CI Configuration
+* `./conf.py` sphinx configuration
+* `./.travis.yml` configuration of travis CI environment
+* `./requirements.txt` required python packages for execution of notebooks
+* `./ci/requirements.txt` required python packages for CI (sphinx environment)
