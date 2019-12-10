@@ -8,6 +8,6 @@
 
 # Continuous Integration
 
-Is realised by building a PDF using `sphinx` with the `nbsphinx` extension
+Is realised by building a PDF using [sphinx](http://www.sphinx-doc.org) with the [nbsphinx](https://nbsphinx.readthedocs.io) extension
 
 * sphinx configuration: `conf.py`
